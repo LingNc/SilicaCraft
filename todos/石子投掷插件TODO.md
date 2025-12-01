@@ -4,7 +4,7 @@
 核心目标是让玩家手中的“石子”能够像雪球一样被扔出去，并且在飞行过程中，实体外观必须渲染为该自定义物品的材质，而非默认的雪球贴图。
 注：本项目不需要飞行轨迹粒子特效 (Trails)，仅需实现投掷物理与外观同步。
 2. 技术栈要求
- * 服务端核心： Paper / Spigot
+ * 服务端核心： Paper
  * API 版本： 1.21 (必须支持 1.21 新版实体元数据 API)
  * Java 版本： Java 21
 3. 核心功能需求
@@ -44,7 +44,7 @@
 Snowball projectile = player.launchProjectile(Snowball.class);
 
 // 【核心步骤】这行代码决定了飞出去的是"石子"还是"雪球"
-projectile.setItem(handItem); 
+projectile.setItem(handItem);
 
 // 标记实体以便监听器识别
 projectile.addScoreboardTag("custom_pebble");

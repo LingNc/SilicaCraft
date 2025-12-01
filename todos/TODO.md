@@ -12,3 +12,5 @@ SilicaCraft
     ├── 沙子再生和石子数据包TODO.md
     └── 石子投掷插件TODO.md
 todos中是计划说明书和石子贴图。（贴图来源标注一下，用的这个mod https://www.mcmod.cn/item/485090.html） 中的花岗岩石子贴图）
+3. 包名是lingnc/silicacraft.
+4. 提供一个构建脚本build.sh,将数据包、资源包分别打包为zip然后放进build/目录中，并且把编译好的.jar也移动到build/中去。
