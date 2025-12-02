@@ -1,0 +1,22 @@
+name: PebbleCraft
+main: com.lingnc.silicacraft.pebble.PebbleCraftPlugin
+version: 1.0.0
+api-version: "1.21"
+author: SilicaCraft
+website: https://github.com/lingnc/SilicaCraft
+description: Adds throwable Pebbles plus the custom crafting loop (Cobble <-> Pebbles -> Gravel -> Sand).
+commands:
+  silicacraft:
+    description: Base SilicaCraft utility command.
+    usage: /silicacraft <category> <action> [value]
+    permission: silicacraft.command
+permissions:
+  silicacraft.command:
+    description: Allows executing /silicacraft and viewing subcommand info.
+    default: true
+  silicacraft.pebble.speed:
+    description: Allows adjusting the Pebble throw speed via /silicacraft pebble speed.
+    default: op
+  silicacraft.pebble.cooldown:
+    description: Allows adjusting the Pebble throw cooldown via /silicacraft pebble cooldown.
+    default: op

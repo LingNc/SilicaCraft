@@ -1,0 +1,6 @@
+# PebbleCraft configuration
+# 调整石子被投掷时的速度倍率。默认接近雪球，建议范围 0.1 - 6.0。
+throw-speed: 2.6
+
+# 两次投掷之间的冷却时间（秒）。0 表示没有额外冷却，建议范围 0 - 5。
+throw-cooldown-seconds: 0.35
