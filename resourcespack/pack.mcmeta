@@ -1,0 +1,9 @@
+{
+  "pack": {
+    "description": "SilicaCraft 1.21.x v1.0.0",
+    "pack_format": 69,
+    "supported_formats": [34, 69],
+    "min_format": 34,
+    "max_format": 69
+  }
+}

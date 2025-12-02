@@ -1,0 +1,19 @@
+{
+  "model": {
+    "type": "minecraft:select",
+    "property": "minecraft:custom_model_data",
+    "cases": [
+      {
+        "when": "pebble",
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/pebble"
+        }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "minecraft:item/clay_ball"
+    }
+  }
+}
